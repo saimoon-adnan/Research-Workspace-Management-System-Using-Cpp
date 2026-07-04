@@ -9,8 +9,8 @@ public:
     int id;
     string username;
     string password;
-    string role;        // "student" or "supervisor"
-    string email;
+    string role;        // student or supervisor
+    string email;  
     int failedAttempts = 0;
     bool isLocked = false;
 
@@ -23,7 +23,7 @@ class ResoriumSystem {
 private:
     vector<User> users;
     User* currentUser = nullptr;
-    int nextUserId = 3;  // 1 and 2 already seeded
+    int nextUserId = 3;  // 1 and 2 already added
 
 public:
     ResoriumSystem() {
